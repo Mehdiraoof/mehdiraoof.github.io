@@ -44,6 +44,14 @@ The site runs on **Jekyll** (GitHub Pages' native build — no custom plugins be
   via `sitemap: false` in its front matter.
 - **Blog (`/blog/`)** — planned. SEO articles as Markdown files in `_posts/`, rendered
   through `layout: default`.
+- **Syntisage (`/syntisage/`)** — live. Case study: Mehdi is **Founder**, Aria is
+  **Co-founder**. Describe benefits only; never publish internals (architecture, code,
+  repo links, prompts, rules, data structures, setup steps, internal screenshots).
+  Public copy says "Syntisage", never its internal core name.
+- **`/tools/pulseo/`** — redirects to `/syntisage/` (`redirect_to` front matter).
+  `/tools/pulseo/privacy/` and `/terms/` serve a Google OAuth app: keep their URLs,
+  don't delete or rename them, don't link them from elsewhere, keep them
+  `noindex` (`robots` front matter) and out of the sitemap.
 - **Tools (`/tools/`)** — live. Built from `tools/index.html` with `layout: default`,
   `og_type: website`, and in-page JSON-LD: a `CollectionPage` with an `ItemList` of the
   published extension(s), plus a `BreadcrumbList`. Individual tool landing pages would
